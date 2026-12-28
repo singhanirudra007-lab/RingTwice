@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ring to Book · RingTwice</title>
+  <meta name="description" content="Drag the retro phone dial twice to open Cal.com.">
+  <style>
+    body {
+      margin: 0;
+      padding: 0 4vw;
+      min-height: 100svh;
+      display: grid;
+      grid-template-columns: 100%;
+      place-items: center;
+      background: radial-gradient(ellipse at 50% 39%, #561516, #300507 55%, #190103);
+      color: #f7e2bd;
+      text-align: center;
+    }
+    a { color: inherit; }
+  </style>
+</head>
+<body>
+  <!-- Replace data-cal with the public URL of your Cal.com event. -->
+  <script src="./embed.js" data-cal="https://cal.com/" data-width="570" data-demo></script>
+  <noscript>Enable JavaScript to use the dial or <a href="https://cal.com/">open Cal.com</a>.</noscript>
+</body>
+</html>
